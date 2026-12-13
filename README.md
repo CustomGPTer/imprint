@@ -10,7 +10,31 @@
 
 ## About Imprint
 
-Imprint is a free Android app for watermarking. Make a mark once from words, a logo, shapes, a signature or a QR code, and put it on a photo, a batch of photos, a PDF or a video. No adverts, no account.
+Imprint puts your watermark on photos, PDFs and videos. 120 designs to start from, 1,824 typefaces, batches, presets and a backup file.
+
+### Making a mark
+
+- **120 designs to start from:** Copyright lines, signatures, round stamps, badges, Draft and Confidential marks and more, in eight groups. Every one can be changed.
+- **An editor that does the lot:** Words, logos and 14 shapes on one canvas, with outline, shadow, glow, a box behind the words and words bent round a curve.
+- **1,824 typefaces:** 204 inside the app, the rest fetched from Google Fonts the first time you choose one, plus your own font files.
+
+### Placing it
+
+- **Three ways to place it:** Single, in nine positions or dragged; tiled across the whole picture at any angle; or a cross with lines to the corners.
+- **Light or dark, worked out for you:** Imprint can turn the mark white over dark areas and dark over light ones.
+- **Batches with a review strip:** Place the mark once on a set of photos, then check each one and move it on a single photo if needed.
+
+### Photos, PDFs and videos
+
+- **One mark, three kinds of file:** Photos save as JPG, PNG or WebP. PDFs stay PDFs, with their words still searchable. Videos save as MP4 with their sound.
+- **Moving marks on video:** A mark that sits still, or one that moves around the picture.
+- **Details in the file:** Your name and a copyright line can be written into the file's details too.
+
+### Saving time
+
+- **Last used, favourites and presets:** A preset remembers a watermark and exactly how it sits, so a repeat job is one tap.
+- **Brand kits:** Watermarks, colours, typefaces and logo grouped by company or project.
+- **Live stamps, signature and QR code:** Words that fill themselves in, a drawn signature and a QR code, each switched on in Settings.
 
 ## Download the Imprint APK
 
