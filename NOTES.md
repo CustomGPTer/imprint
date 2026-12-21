@@ -1,8 +1,7 @@
-Imprint 1.0.1 joins TorusApps.com.
+Imprint 1.0.2.
 
-- New in About: an update check against the signed TorusApps catalogue (Update available opens Imprint's page; nothing downloads inside the app), More apps, privacy policy and hello@torusapps.com.
-- The website link goes to torusapps.com/imprint; no github.io links are left.
-- New opening: Android 12+ splash in Imprint's colours, then a 2-second animated opening screen.
-- About shows Developed by Jonathan Jackson.
+- Page ranges with spaces, like "2 - 4", now mean pages 2 to 4 instead of every page. A dash on its own is ignored, and very large page numbers are handled instantly.
+- Save is greyed out when the page range matches no pages, so a PDF can't be saved without its watermark.
+- Pictures, videos and PDFs are only reported as saved once the gallery has actually added them.
 
 Installs over the earlier version and keeps everything.
