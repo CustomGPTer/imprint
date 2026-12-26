@@ -1,7 +1,7 @@
-Imprint 1.0.2.
+Imprint 1.0.3
 
-- Page ranges with spaces, like "2 - 4", now mean pages 2 to 4 instead of every page. A dash on its own is ignored, and very large page numbers are handled instantly.
-- Save is greyed out when the page range matches no pages, so a PDF can't be saved without its watermark.
-- Pictures, videos and PDFs are only reported as saved once the gallery has actually added them.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Imprint follows your phone's language, or pick one in Settings > Language.
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current Imprint to keep everything.
